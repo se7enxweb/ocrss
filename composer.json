@@ -1,6 +1,6 @@
 {
-    "name": "opencontent/ocrss-ls",
-    "description": "Opencontent RSS",
+    "name": "se7enxweb/ocrss",
+    "description": "Creates and exports RSS feeds from Exponential content.",
     "type": "exponential-extension",
     "authors": [        
         {

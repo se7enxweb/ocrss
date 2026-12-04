@@ -11,7 +11,7 @@ class ocrssInfo
     public static function info()
     {
         return array( 'Name' => "ocrss",
-                      'Version' => "1.4.5",
+                      'Version' => "1.4.6",
                       'Official status' => "Approved",
                       'Copyright' => "Copyright (C) OpencontentCoop; Copyright (C) 2026 7x",
                       'License' => "as stated by the original authors",
